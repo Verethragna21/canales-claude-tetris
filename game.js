@@ -258,6 +258,7 @@ function loop(ts) {
     }
   }
   draw();
+  if (gameOver) return; // endGame() cancelled the loop; don't reschedule it
   animId = requestAnimationFrame(loop);
 }
 
