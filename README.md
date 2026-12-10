@@ -86,6 +86,7 @@ Después abre `http://localhost:8000` en el navegador.
 | `↓` `↓`   | Doble toque: hard drop            |
 | `Espacio` | Hard drop (caída instantánea)     |
 | `P`       | Pausar / reanudar                 |
+| `K`       | Cambiar skin (Retro/Neon/Pastel/Pixel art) |
 
 ---
 

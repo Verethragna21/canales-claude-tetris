@@ -206,3 +206,35 @@ kbd {
 #theme-toggle:hover {
   border-color: var(--accent);
 }
+
+/* ---- Skin selector ---- */
+.skin-picker {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#skin-select {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 6px 8px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+#skin-select option {
+  background: var(--board-bg);
+  color: var(--text);
+}
+
+#skin-select:hover {
+  border-color: var(--accent);
+}
+
+/* Neon: black board regardless of theme */
+body.skin-neon #board,
+body.skin-neon #next-canvas {
+  background: #000;
+}
