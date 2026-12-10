@@ -26,5 +26,6 @@ Three files: `index.html` (canvas `#board` 300×600, side panel, `#overlay` for 
 - **Scoring** is split between `clearLines` (line table × level; level and `dropInterval` recalculated there), `softDrop` (+1 per row) and `hardDrop` (+2 per row).
 - **Pause/game over** work by cancelling the animation frame (`cancelAnimationFrame(animId)`) and showing the overlay; `togglePause` restarts `loop` and resets `lastTime`.
 - Rotation (`tryRotate`) is clockwise only with horizontal wall kicks `[0, -1, 1, -2, 2]`; there is no SRS table or floor kick.
+- Skins: `SKINS` (retro/neon/pastel/pixel) each hold `colors` (aligned with `PIECES`), optional `background`, and `drawBlock`. `COLORS` is a `let` reassigned by `applySkin()` (persisted in localStorage `skin`, `K` cycles, `#skin-select`). The global `drawBlock` wraps the skin renderer in `save()/restore()` so neon's `shadowBlur` never leaks.
 - Rendering: `draw()` renders grid, board, ghost (alpha 0.2 via `ghostY()`) and current piece; `drawNext()` renders to the separate `#next-canvas`. Element IDs in `index.html` are looked up at the top of `game.js`, so renaming one requires updating both.
 
