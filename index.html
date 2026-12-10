@@ -52,7 +52,25 @@
       <div class="overlay-box">
         <p id="overlay-title">GAME OVER</p>
         <p id="overlay-score"></p>
+        <div id="records-panel" class="hidden">
+          <form id="record-form" class="hidden">
+            <label for="record-name">¡Nuevo record! Tu nombre:</label>
+            <input id="record-name" type="text" maxlength="12" autocomplete="off" />
+            <button type="submit" id="save-record-btn">Guardar</button>
+          </form>
+          <div id="records-table"></div>
+          <button type="button" id="reset-records-btn" class="link-btn">Borrar records</button>
+        </div>
         <button id="restart-btn">Reiniciar</button>
+      </div>
+    </div>
+
+    <div id="start-screen" class="overlay">
+      <div class="overlay-box">
+        <p id="start-title">TETRIS</p>
+        <div id="start-records"></div>
+        <button type="button" id="start-reset-btn" class="link-btn">Borrar records</button>
+        <button type="button" id="start-btn">Jugar</button>
       </div>
     </div>
   </div>
