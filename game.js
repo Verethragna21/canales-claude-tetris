@@ -26,7 +26,10 @@ const PIECES = [
   [[0,0,7],[7,7,7],[0,0,0]],                  // L
 ];
 
-const LINE_SCORES = [0, 100, 300, 500, 800];
+const DOUBLE_TAP_MS = 300;
+let lastDownPress = 0;
+
+const LINE_SCORES =[0, 100, 300, 500, 800];
 
 const canvas = document.getElementById('board');
 const ctx = canvas.getContext('2d');
@@ -284,9 +287,19 @@ document.addEventListener('keydown', e => {
     case 'ArrowRight':
       if (!collide(current.shape, current.x + 1, current.y)) current.x++;
       break;
-    case 'ArrowDown':
-      softDrop();
+    case 'ArrowDown': {
+      e.preventDefault();
+      if (e.repeat) { softDrop(); break; }
+      const now = performance.now();
+      if (now - lastDownPress <= DOUBLE_TAP_MS) {
+        lastDownPress = 0;
+        hardDrop();
+      } else {
+        lastDownPress = now;
+        softDrop();
+      }
       break;
+    }
     case 'ArrowUp':
     case 'KeyX':
       tryRotate();

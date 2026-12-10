@@ -83,6 +83,7 @@ Después abre `http://localhost:8000` en el navegador.
 | `←` / `→` | Mover la pieza horizontalmente    |
 | `↑` o `X` | Rotar la pieza en sentido horario |
 | `↓`       | Soft drop (bajar más rápido)      |
+| `↓` `↓`   | Doble toque: hard drop            |
 | `Espacio` | Hard drop (caída instantánea)     |
 | `P`       | Pausar / reanudar                 |
 
