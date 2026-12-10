@@ -85,7 +85,7 @@ Después abre `http://localhost:8000` en el navegador.
 | `↓`       | Soft drop (bajar más rápido)      |
 | `↓` `↓`   | Doble toque: hard drop            |
 | `Espacio` | Hard drop (caída instantánea)     |
-| `P`       | Pausar / reanudar                 |
+| `P` / `Esc` | Pausar / reanudar (abre el menú de pausa: Reanudar, Reiniciar, Ver controles, Nivel inicial) |
 
 ---
 

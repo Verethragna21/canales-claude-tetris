@@ -28,3 +28,4 @@ Three files: `index.html` (canvas `#board` 300×600, side panel, `#overlay` for 
 - Rotation (`tryRotate`) is clockwise only with horizontal wall kicks `[0, -1, 1, -2, 2]`; there is no SRS table or floor kick.
 - Rendering: `draw()` renders grid, board, ghost (alpha 0.2 via `ghostY()`) and current piece; `drawNext()` renders to the separate `#next-canvas`. Element IDs in `index.html` are looked up at the top of `game.js`, so renaming one requires updating both.
 
+- **Pause menu**: `P`/`Escape` toggle pause and show `#pause-menu` (Reanudar, Reiniciar, Ver controles, Nivel inicial) inside `#overlay`. `startLevel` (localStorage `startLevel`) is applied in `init()`; level is `startLevel + floor(lines/10)`. Game keys are ignored while paused and for `RESUME_GRACE_MS` after resuming (`inputBlockedUntil`).
